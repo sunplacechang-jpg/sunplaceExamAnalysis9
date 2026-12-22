@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桃連區模考落點分析</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2.0">
+</head>
+<body>
+<main>
+<h1>桃連區模考落點分析</h1>
+<p class="mute">成績只存在這台裝置的瀏覽器，換裝置前請下載備份。</p>
+<nav id="nav"></nav>
+<div id="prog" role="status" hidden><span></span><progress max="1" value="0"></progress><button id="cancel">取消辨識</button></div>
+<div id="msg" role="status" class="warn"></div>
+<div id="view"></div>
+<div id="editor" hidden role="dialog" aria-label="調整辨識範圍">
+<div class="bar"><p id="edhelp"></p><div class="row"><button class="pri" id="edgo">開始辨識</button><button id="edskip">略過</button><button id="edundo">上一步</button><label>放大<select id="edz"><option value="1">1×</option><option value="2">2×</option><option value="3">3×</option></select></label><button id="edclose">關閉</button></div></div>
+<div class="stage"><canvas id="edc"></canvas></div>
+</div>
+<noscript>請開啟 JavaScript。</noscript>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+<script src="config.js?v=2.0"></script>
+<script src="ocr.js?v=2.0"></script>
+<script src="app.js?v=2.0"></script>
+</body>
+</html>
